@@ -1,0 +1,11 @@
+data:
+  provider: "alpha_vantage"
+  symbol: "AAPL"        # or whatever you plan to test
+  interval: "daily"     # we’ll map this to Alpha Vantage endpoints in Phase 1
+  lookback_days: 60
+
+features:
+  sma_window: 14
+
+strategy:
+  name: "buy_and_hold"
